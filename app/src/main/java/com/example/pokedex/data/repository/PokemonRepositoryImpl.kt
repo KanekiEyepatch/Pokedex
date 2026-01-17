@@ -29,7 +29,6 @@ class PokemonRepositoryImpl(
         }
     }
 
-
     override suspend fun getPokemonDetail(name: String): Pokemon {
         val detail = api.getPokemonDetail(name)
 
